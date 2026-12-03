@@ -1,5 +1,5 @@
 # So sánh hai cấu trúc Auto Layout của thẻ xuất kho vật tư
-[XEM BÀI LÀM Ở ĐÂY](
+[XEM BÀI LÀM Ở ĐÂY](https://www.figma.com/design/n46mfYp5v8VGAA0zWuB77j/Untitled?node-id=0-1&t=CXW52eSyl1EFiUzJ-1)
 
 ### Ảnh bước 2
 <img width="1280" height="673" alt="image" src="https://github.com/user-attachments/assets/e31d0ba9-e936-4286-b032-1002ace7f6eb" />
